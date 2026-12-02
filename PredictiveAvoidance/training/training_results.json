@@ -1,0 +1,27 @@
+{
+  "train": {
+    "n": 7000,
+    "accuracy": 0.9634,
+    "precision": 0.9648,
+    "recall": 0.9631,
+    "f1": 0.964,
+    "tp": 3423,
+    "tn": 3321,
+    "fp": 125,
+    "fn": 131
+  },
+  "held_out_synthetic_test": {
+    "n": 2000,
+    "accuracy": 0.964,
+    "precision": 0.9525,
+    "recall": 0.9771,
+    "f1": 0.9646,
+    "tp": 982,
+    "tn": 946,
+    "fp": 49,
+    "fn": 23
+  },
+  "method": "Gaussian product fuzzy membership (9 rules), normalized Sugeno output, sigmoid, Adam-trained premises and consequents",
+  "ground_truth": "1D constant-relative-velocity predicted contact within 2.5s; 0.55m safety clearance",
+  "limitation": "Synthetic holdout is not Webots validation; no lateral crossing velocity, occlusion or stable object tracking"
+}

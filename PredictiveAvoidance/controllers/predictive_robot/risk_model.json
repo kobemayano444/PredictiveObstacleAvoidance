@@ -1,0 +1,132 @@
+{
+  "type": "trained_gaussian_sugeno_binary",
+  "input_features": [
+    "front_depth_m",
+    "relative_closing_speed_mps"
+  ],
+  "normalization": [
+    [
+      0.15,
+      3.5
+    ],
+    [
+      -0.7,
+      1.6
+    ]
+  ],
+  "centers": [
+    [
+      0.73416718,
+      0.38185627
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.01162556,
+      0.98020386
+    ],
+    [
+      0.29019281,
+      0.65568356
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.99982515,
+      0.7220639
+    ],
+    [
+      0.97392747,
+      0.63275148
+    ],
+    [
+      0.63662221,
+      0.91296393
+    ]
+  ],
+  "widths": [
+    [
+      0.2541012,
+      0.17598803
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.10054041,
+      0.33786597
+    ],
+    [
+      0.24810894,
+      0.13990424
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.11819343,
+      0.10284888
+    ],
+    [
+      0.10325461,
+      0.10348422
+    ],
+    [
+      0.3045143,
+      0.12534708
+    ]
+  ],
+  "consequents": [
+    -8.28882143,
+    3.31519097,
+    3.61067381,
+    7.10430762,
+    6.84324818,
+    2.93875865,
+    -3.47456975,
+    -5.62481766,
+    7.24082382
+  ],
+  "bias": 0.63940799,
+  "training_summary": {
+    "train": {
+      "n": 7000,
+      "accuracy": 0.9634,
+      "precision": 0.9648,
+      "recall": 0.9631,
+      "f1": 0.964,
+      "tp": 3423,
+      "tn": 3321,
+      "fp": 125,
+      "fn": 131
+    },
+    "held_out_synthetic_test": {
+      "n": 2000,
+      "accuracy": 0.964,
+      "precision": 0.9525,
+      "recall": 0.9771,
+      "f1": 0.9646,
+      "tp": 982,
+      "tn": 946,
+      "fp": 49,
+      "fn": 23
+    },
+    "method": "Gaussian product fuzzy membership (9 rules), normalized Sugeno output, sigmoid, Adam-trained premises and consequents",
+    "ground_truth": "1D constant-relative-velocity predicted contact within 2.5s; 0.55m safety clearance",
+    "limitation": "Synthetic holdout is not Webots validation; no lateral crossing velocity, occlusion or stable object tracking"
+  }
+}
