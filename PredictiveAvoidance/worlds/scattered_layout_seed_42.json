@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "arena_m": [
+    25,
+    25
+  ],
+  "robot_start_xy": [
+    -4,
+    0
+  ],
+  "static_crate_xy": [
+    1.335,
+    -1.043
+  ],
+  "static_boulder_xy": [
+    7.268,
+    0.626
+  ],
+  "dog_start_xy": [
+    -1.031,
+    1.767
+  ],
+  "dog_end_xy": [
+    -1.746,
+    -1.516
+  ],
+  "human_start_xy": [
+    4.366,
+    -2.18
+  ],
+  "human_end_xy": [
+    3.529,
+    2.141
+  ],
+  "dog_period_s": 21.1,
+  "human_period_s": 27.14,
+  "note": "This test scatters obstacles across a broad forward corridor. Current robot is NOT a global exploration planner."
+}
